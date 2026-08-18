@@ -1,0 +1,38 @@
+body{
+    background-color: #A5DBA0;
+}
+
+h1{
+    background-color: #B30000;
+    color: rgb(158, 137, 137);
+}
+
+p{
+    background-color: black;
+    color: antiquewhite;
+}
+
+img{
+    width: 100px;
+    height: 100px;
+}
+
+.medio{
+    background-color: black;
+    color: #BFB01B;
+    font-family: Impact;
+}
+
+.rojo{
+    color: #B30000;
+    background-color: black;
+}
+
+.verde{
+    color: #1D8210;
+    background-color: black;
+}
+
+#rosa{
+    background-color: palevioletred;
+}
